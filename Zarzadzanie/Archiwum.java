@@ -53,4 +53,11 @@ public class Archiwum {
             }
         }
     }
+
+    public static void wyswietlDokumenty() {
+        System.out.println("--- Dokumenty w archiwum ---");
+        for (int i = 0; i < liczbaDokumentow; i++) {
+            dokumenty[i].wyswietlDane();
+        }
+    }
 }
