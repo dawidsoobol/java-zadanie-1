@@ -1,5 +1,7 @@
 package Biuro;
 
+import Zarzadzanie.Archiwum;
+
 public class Pracownik {
 
     private String imie;
@@ -37,5 +39,14 @@ public class Pracownik {
 
     public void setStanowisko(String stanowisko) {
         this.stanowisko = stanowisko;
+    }
+
+    public void dodajDokumentDoArchiwum(String nazwa, String tresc, String dataUtworzenia) {
+        Dokument nowyDokument = new Dokument(nazwa, tresc, this, dataUtworzenia);
+        Archiwum.dodajDokument(nowyDokument);
+    }
+
+    public void wyswietlDane() {
+        System.out.println("Pracownik: " + imie + " " + nazwisko + ", stanowisko: " + stanowisko);
     }
 }
