@@ -48,4 +48,9 @@ public class Dokument {
     public void setDataUtworzenia(String dataUtworzenia) {
         this.dataUtworzenia = dataUtworzenia;
     }
+
+    public void wyswietlDane() {
+        String autorInfo = (autor != null) ? (autor.getImie() + " " + autor.getNazwisko()) : "brak";
+        System.out.println("Dokument: " + nazwa + " | autor: " + autorInfo + " | data: " + dataUtworzenia + " | tresc: " + tresc);
+    }
 }
